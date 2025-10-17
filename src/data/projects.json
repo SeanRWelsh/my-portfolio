@@ -1,0 +1,23 @@
+[
+	{
+		"title": "Blackjack (Java Command Line)",
+		"description": "A simple command-line Blackjack game written in Java. Implements object-oriented design, handling of card decks, and user input/output. Developed as part of COMP501 coursework.",
+		"technologies": ["Java", "OOP", "CLI", "GitHub"],
+		"image": "/images/blackjack-terminal.png",
+		"github": "https://github.com/SeanRWelsh/COMP501/tree/master/src/BlackJack"
+	},
+	{
+		"title": "CS531 HW2",
+		"description": "Homework 2 from CS531 (Computer Systems) involving IP address parsing & alias mapping in C. Implements a linked list data structure to store IPv4 address + alias pairs and supports insert, lookup, and deletion.",
+		"technologies": ["C", "Data Structures", "Systems Programming", "GitHub"],
+		"image": "/images/cs531_hw2.png",
+		"github": "https://github.com/SeanRWelsh/CS531/tree/main/HW2"
+	},
+	{
+		"title": "DMV MTB Trail Status",
+		"description": "A full-stack web application that tracks and presents the open/closed status of mountain biking trails in the DMV region. It aggregates trail data, weather forecasts, and crowd-sourced feedback to inform riders before they go.",
+		"technologies": ["React", "Ruby on Rails", "PostgreSQL", "API Integration", "GitHub"],
+		"image": "/images/dmv_mtb_status.png",
+		"github": "https://github.com/SeanRWelsh/DMV_MTB_trail_status"
+	}
+]
